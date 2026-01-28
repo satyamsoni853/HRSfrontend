@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:8000";
+const API_URL = "https://hrsbackend.onrender.com";
 
 // --- MOCK DATA CONFIGURATION ---
 // Set this to 'false' when your Python backend is running to use the real database.
